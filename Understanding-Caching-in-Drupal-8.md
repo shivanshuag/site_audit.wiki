@@ -1,7 +1,5 @@
 *This page contains a list of articles that helped me understand how caching works in Drupal 8. Most of the changes with regard to caching are fairly new, so anyone who starts looking into it may have a hard time finding the right keywords to search for*
 
-# Understanding Caching in Drupal 8 
-
 If you go and have a look at the `/admin/config/development/performance` page of a Drupal 8 site, you will find most of the caching options which were there in Drupal 7 missing. There is no option for enabling Page Cahing, Block cahing etc. on the page. Where did they all go?
 
 ## Cache API in Drupal 8
